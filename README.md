@@ -1,7 +1,6 @@
 # Hello 👨‍🔬
 I’m **Younes**, a **hybrid Engineer/Scientist** 💻 I enjoy experimenting in scientific computing!
 
-
 <p align="center">
   <img src="assets/demo_particle_sim.gif" width="70%">
 </p>
